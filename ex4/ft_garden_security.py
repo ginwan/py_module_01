@@ -4,7 +4,7 @@ class Plant():
         self._height = height
         self._age = age
 
-    def get_height(self):
+    def get_height(self) -> float:
         return self._height
 
     def set_height(self, new_height: float):
@@ -14,7 +14,7 @@ class Plant():
         else:
             self._height = new_height
 
-    def get_age(self):
+    def get_age(self) -> int:
         return self._age
 
     def set_age(self, new_age: int):
