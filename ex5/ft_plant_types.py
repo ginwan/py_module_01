@@ -87,8 +87,8 @@ class Vegetable(Plant):
 
     def show(self) -> str:
         return (f"{super().show()}\n"
-                f"Harvest season: {self.harvest_season}\n"
-                f"Nutritional value: {int(self.nutritional_value)}"
+                f" Harvest season: {self.harvest_season}\n"
+                f" Nutritional value: {int(self.nutritional_value)}"
                 )
 
 
