@@ -81,10 +81,10 @@ class Tree(Plant):
 
 
 class Vegetable(Plant):
-    def __init__(self, name, height, age, harvest_season, nutritional_value):
+    def __init__(self, name, height, age, harvest_season):
         super().__init__(name, height, age)
         self.harvest_season = harvest_season
-        self.nutritional_value = nutritional_value
+        self.nutritional_value = 0
 
     def grow(self) -> None:
         super().grow()
@@ -104,13 +104,12 @@ class Vegetable(Plant):
 def ft_plant_types() -> None:
     rose = Flower("rose", 15, 10, "red")
     oak = Tree("Oak", 200, 365, 5)
-    tomato = Vegetable("Tomato", 5, 10, "April", 0)
+    tomato = Vegetable("Tomato", 5, 10, "April")
     print("=== Garden Plant Types ===")
 
     print("=== Flower")
     print(rose.show())
     print("[asking the rose to bloom]")
-    rose = Flower("rose", 15, 10, "red")
     rose.bloom()
     print(rose.show())
 
