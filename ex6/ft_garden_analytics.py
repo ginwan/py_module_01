@@ -89,8 +89,8 @@ class Flower(Plant):
             )
         return (
             f"{super().show()}\n"
-            f"Color: {self.color}\n"
-            f"{status}"
+            f" Color: {self.color}\n"
+            f" {status}"
         )
 
 
@@ -118,7 +118,7 @@ class Tree(Plant):
 
         def display(self) -> None:
             super().display()
-            print(f"{self._shade_calls} shade")
+            print(f" {self._shade_calls} shade")
 
     def show(self) -> str:
         return f"{super().show()} \n Trunk diameter: {self.trunk_diameter:.1f}"
