@@ -121,7 +121,9 @@ class Tree(Plant):
             print(f" {self._shade_calls} shade")
 
     def show(self) -> str:
-        return f"{super().show()} \n Trunk diameter: {self.trunk_diameter:.1f}"
+        return (
+            f"{super().show()}\n Trunk diameter: {self.trunk_diameter:.1f}cm"
+            )
 
 
 class Seed(Flower):

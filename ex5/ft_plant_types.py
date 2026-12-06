@@ -48,11 +48,18 @@ class Flower(Plant):
 
     def bloom(self):
         self.is_bloomed = True
-        name = self.name.capitalize()
-        print(f"{name} is blooming beautifully!")
 
     def show(self) -> str:
-        return f"{super().show()}\n Color: {self.color}"
+        status = (
+            f"{self.name.capitalize()} is blooming beautifully!"
+            if self.is_bloomed
+            else f"{self.name.capitalize()} has not bloomed yet"
+        )
+        return (
+                f"{super().show()}\n"
+                f" Color: {self.color}\n"
+                f"{status}"
+                )
 
 
 class Tree(Plant):
@@ -68,7 +75,9 @@ class Tree(Plant):
         )
 
     def show(self) -> str:
-        return f"{super().show()}\n Trunk diameter: {self.trunk_diameter}"
+        return (
+            f"{super().show()}\n Trunk diameter: {self.trunk_diameter:.1f}cm"
+            )
 
 
 class Vegetable(Plant):
@@ -100,11 +109,10 @@ def ft_plant_types() -> None:
 
     print("=== Flower")
     print(rose.show())
-    print("Rose has not bloomed yet")
     print("[asking the rose to bloom]")
     rose = Flower("rose", 15, 10, "red")
-    print(rose.show())
     rose.bloom()
+    print(rose.show())
 
     print("\n=== Tree")
     print(oak.show())
