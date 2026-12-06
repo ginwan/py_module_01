@@ -10,11 +10,14 @@ class Plant():
 
 
 def ft_garden_data() -> None:
-    rose = Plant("Rose", 25, 30)
-    sunflower = Plant("Sunflower", 80, 45)
-    cactus = Plant("Cactus", 15, 120)
+    plants = [
+        Plant("Rose", 25, 30),
+        Plant("Sunflower", 80, 45),
+        Plant("Cactus", 15, 120)
+    ]
     print("=== Garden Plant Registry ===")
-    print(f"{rose.show()}\n{sunflower.show()}\n{cactus.show()}")
+    for plant in plants:
+        print(f"{plant.show()}")
 
 
 if __name__ == "__main__":
